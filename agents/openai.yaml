@@ -1,0 +1,4 @@
+interface:
+  display_name: "TAM市场测算"
+  short_description: "按本地行业和岗位测算市场规模，核实数据与价格，输出简练易懂的Excel"
+  default_prompt: "使用 $tam-sizing，参照我的最终版表格，用机构预算法和人数乘年费法测算目标市场，并保留清楚的来源与假设"
